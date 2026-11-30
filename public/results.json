@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T17:44Z",
+  "generated": "2026-11-30T20:40Z",
   "thresholds": {
     "roe_min": 0.12,
     "op_margin_min": 0.08,
@@ -2418,7 +2418,7 @@
       "currentRatio": 0.6759852455833819,
       "yearsPos": 13,
       "yearsData": 17,
-      "marketCap": 51578065000.0,
+      "marketCap": 51331280000.0,
       "fcf": 1282000000.0,
       "fiscalYear": 2026,
       "gates": {
@@ -4838,7 +4838,7 @@
       "currentRatio": 2.1899250755052453,
       "yearsPos": 16,
       "yearsData": 16,
-      "marketCap": 161411179219.0,
+      "marketCap": 160781926552.0,
       "fcf": 3122066000.0,
       "fiscalYear": 2026,
       "gates": {
@@ -8974,7 +8974,7 @@
       "currentRatio": 0.9353334294918025,
       "yearsPos": 4,
       "yearsData": 4,
-      "marketCap": 78216269037.0,
+      "marketCap": 77948614072.0,
       "fcf": 3815000000.0,
       "fiscalYear": 2025,
       "gates": {
@@ -13286,7 +13286,7 @@
       "currentRatio": 0.5555333199919952,
       "yearsPos": 15,
       "yearsData": 17,
-      "marketCap": 27587161641.0,
+      "marketCap": 27592723599.0,
       "fcf": -1969000000.0,
       "fiscalYear": 2025,
       "gates": {
