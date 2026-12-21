@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T14:31Z",
+  "generated": "2026-12-21T17:25Z",
   "thresholds": {
     "roe_min": 0.12,
     "op_margin_min": 0.08,
@@ -10,12 +10,12 @@
     "min_years_of_data": 5
   },
   "counts": {
-    "screened": 500,
-    "graded": 399,
+    "screened": 499,
+    "graded": 398,
     "shortlist": 26,
-    "rejected": 373,
+    "rejected": 372,
     "flagged": 0,
-    "skipped": 3
+    "skipped": 4
   },
   "shortlist": [
     {
@@ -5433,50 +5433,6 @@
       "dataComplete": true
     },
     {
-      "t": "A",
-      "name": "AGILENT TECHNOLOGIES, INC.",
-      "sector": "Industrials",
-      "price": 183.41,
-      "eps": 4.19,
-      "bvps": 20.92017158343076,
-      "graham": 44.410012114701516,
-      "mos": -3.129924565800419,
-      "pe": 43.77326968973747,
-      "pb": 8.767136505957952,
-      "roe": 0.2102407595795185,
-      "roic": 0.20864883055695777,
-      "de": 0.0076297049847405905,
-      "fcfYield": 0.02850591242994023,
-      "grossMargin": null,
-      "opMargin": null,
-      "fScore": 3,
-      "fScoreMax": 5,
-      "currentRatio": 2.0891820580474936,
-      "yearsPos": 4,
-      "yearsData": 4,
-      "marketCap": 51708571112.0,
-      "fcf": 1474000000.0,
-      "fiscalYear": 2025,
-      "gates": {
-        "profitable": true,
-        "roe": true,
-        "fcf": true,
-        "opMargin": false,
-        "fScore": false,
-        "debt": true,
-        "liquidity": true,
-        "consistent": false
-      },
-      "passes": false,
-      "signal": "REJECTED",
-      "shares": 281928854.0,
-      "plausible": true,
-      "shareWarning": false,
-      "revenueCagr": -0.01719981751084243,
-      "earningsCagr": 0.19921650808468083,
-      "dataComplete": false
-    },
-    {
       "t": "INTC",
       "name": "Intel Corporation",
       "sector": "Technology",
@@ -5606,50 +5562,6 @@
       "shareWarning": false,
       "revenueCagr": 0.29424791669818107,
       "earningsCagr": null,
-      "dataComplete": true
-    },
-    {
-      "t": "SYY",
-      "name": "Sysco Corporation",
-      "sector": "Consumer Discretionary",
-      "price": 75.64,
-      "eps": 3.89,
-      "bvps": 4.081087441237318,
-      "graham": 18.899660798392553,
-      "mos": -3.0021882300889393,
-      "pe": 19.444730077120823,
-      "pb": 18.53427575104032,
-      "roe": 0.9731209556993529,
-      "roic": 0.9731209556993529,
-      "de": null,
-      "fcfYield": 0.057928807481279335,
-      "grossMargin": 0.18527725635431994,
-      "opMargin": 0.04061184110395211,
-      "fScore": 6,
-      "fScoreMax": 7,
-      "currentRatio": 1.2069382815651473,
-      "yearsPos": 7,
-      "yearsData": 7,
-      "marketCap": 37235359984.0,
-      "fcf": 2157000000.0,
-      "fiscalYear": 2026,
-      "gates": {
-        "profitable": true,
-        "roe": true,
-        "fcf": true,
-        "opMargin": false,
-        "fScore": true,
-        "debt": false,
-        "liquidity": true,
-        "consistent": true
-      },
-      "passes": false,
-      "signal": "REJECTED",
-      "shares": 492270756.0,
-      "plausible": true,
-      "shareWarning": false,
-      "revenueCagr": 0.05178374833153754,
-      "earningsCagr": 0.03623503485430479,
       "dataComplete": true
     },
     {
@@ -6002,6 +5914,50 @@
       "shareWarning": false,
       "revenueCagr": 0.12281661580241754,
       "earningsCagr": 0.4019560797786834,
+      "dataComplete": false
+    },
+    {
+      "t": "A",
+      "name": "Agilent Technologies,\u00a0Inc.",
+      "sector": "Industrials",
+      "price": 183.41,
+      "eps": 4.43,
+      "bvps": 23.944857901441324,
+      "graham": 48.853901700132035,
+      "mos": -2.7542549032374275,
+      "pe": 41.401805869074494,
+      "pb": 7.659682122772585,
+      "roe": 0.19121792018988282,
+      "roic": 0.1829666430092264,
+      "de": 0.045097166592493694,
+      "fcfYield": 0.02659104857293843,
+      "grossMargin": null,
+      "opMargin": null,
+      "fScore": 3,
+      "fScoreMax": 5,
+      "currentRatio": 1.9573924158500213,
+      "yearsPos": 5,
+      "yearsData": 5,
+      "marketCap": 51708571112.0,
+      "fcf": 1373000000.0,
+      "fiscalYear": 2026,
+      "gates": {
+        "profitable": true,
+        "roe": true,
+        "fcf": true,
+        "opMargin": false,
+        "fScore": false,
+        "debt": true,
+        "liquidity": true,
+        "consistent": true
+      },
+      "passes": false,
+      "signal": "REJECTED",
+      "shares": 281521821.0,
+      "plausible": true,
+      "shareWarning": false,
+      "revenueCagr": -0.01719981751084243,
+      "earningsCagr": 0.15712694501223368,
       "dataComplete": false
     },
     {
@@ -8558,7 +8514,7 @@
     },
     {
       "t": "ICE",
-      "name": "INTERCONTINENTAL EXCHANGE, INC.",
+      "name": "Intercontinental Exchange, Inc.",
       "sector": "Finance",
       "price": 173.575,
       "eps": 4.19,
@@ -11638,7 +11594,7 @@
     },
     {
       "t": "KKR",
-      "name": "KKR\u00a0&\u00a0CO.\u00a0INC.",
+      "name": "KKR & Co. Inc.",
       "sector": "Finance",
       "price": 85.94,
       "eps": 4.183494686381649,
@@ -17358,7 +17314,7 @@
     },
     {
       "t": "CMCSA",
-      "name": "COMCAST\u00a0CORPORATION",
+      "name": "COMCAST CORP",
       "sector": "Telecommunications",
       "price": 25.565,
       "eps": 3.71,
@@ -17617,6 +17573,11 @@
     },
     {
       "t": "VYLR",
+      "skipped": true,
+      "reason": "no annual fundamentals found"
+    },
+    {
+      "t": "SYY",
       "skipped": true,
       "reason": "no annual fundamentals found"
     }
