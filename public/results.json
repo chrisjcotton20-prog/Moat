@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T15:43Z",
+  "generated": "2026-12-31T15:53Z",
   "thresholds": {
     "roe_min": 0.12,
     "op_margin_min": 0.08,
@@ -2750,7 +2750,7 @@
     },
     {
       "t": "TRGP",
-      "name": "TARGA RESOURCES CORP.",
+      "name": "Targa Resources Corp.",
       "sector": "Utilities",
       "price": 290.37,
       "eps": 3.66,
